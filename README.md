@@ -6,7 +6,7 @@
 
 ---
 
-## 📈 The Business Challange 
+## 📈 The Business Challenge 
 AtliQ Hardware's departments operated in silos with disconnected Excel files, creating three critical problems:
 
 1. **No Single Source of Truth:** Sales and Finance teams reported conflicting numbers, eroding stakeholder confidence
